@@ -22,5 +22,5 @@ I like building systems from first principles—implementing neural networks in 
 
 ---
 
-**Connect:** [LinkedIn](www.linkedin.com/in/bedabrata-taraphdar-496bb9330) · [Email](bedabratata@gmail.com)
+**Connect:** [LinkedIn](https://www.linkedin.com/in/bedabrata-taraphdar-496bb9330) · [Email](bedabratata@gmail.com)
 
