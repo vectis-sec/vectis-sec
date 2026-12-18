@@ -1,16 +1,26 @@
-## Hi there 👋
+### Bedabrata Taraphdar (`vectis-sec`)
 
-<!--
-**vectis-sec/vectis-sec** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+B.Tech CSE (Cybersecurity) undergraduate at **Rashtriya Raksha University (SITAICS)** working at the intersection of **cybersecurity** and **from-scratch, local-first AI**.
 
-Here are some ideas to get you started:
+I like building systems from first principles—implementing neural networks in native PyTorch, designing offline privacy-preserving AI tools, and digging into Linux, cryptography, and binary reverse engineering through CTFs.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+#### Selected & Ongoing Work
+- **[AI_Voice (EchoGuard)](https://github.com/vectis-sec/AI_Voice)** — Offline, on-device voice forensics and deepfake detection desktop app powered by a 3-class AASIST PyTorch model, FastAPI, and Tauri.
+- **[Python-Mini-Projects](https://github.com/vectis-sec/Python-Mini-Projects)** — Modular ML pipelines built from scratch in native PyTorch (leak-free K-fold CV baselines and MLPs) alongside standalone Python CLI utilities.
+- **SnoopLog** — Unified threat detection project built for FinSpark'26, currently being redesigned from foundational system principles.
+- **Local AI & Domain ML** — Offline multilingual RAG workflows (FastAPI, ChromaDB) and vision-based medicinal plant recognition.
+
+#### Focus Areas
+- **Deep Learning:** Native PyTorch, training & evaluation pipelines from scratch, audio forensics, and computer vision.
+- **Cybersecurity:** CTFs, Linux wargames (OverTheWire Bandit, Natas, Leviathan), binary reverse engineering (Ghidra), cryptography, and VAPT fundamentals.
+- **Core CS:** Data Structures & Algorithms in C/C++ and Linux systems workflows.
+
+#### Stack
+`Python` · `C` · `C++` · `PyTorch` · `NumPy` · `Pandas` · `FastAPI` · `ChromaDB` · `Linux` · `Ghidra` · `Git`
+
+---
+
+**Connect:** [LinkedIn](www.linkedin.com/in/bedabrata-taraphdar-496bb9330) · [Email](bedabratata@gmail.com)
+
